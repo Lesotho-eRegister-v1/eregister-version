@@ -1,0 +1,49 @@
+.version-container {
+  text-align: center;
+  font-size: 12px;
+  color: #699;
+  position: relative;
+}
+
+.version-title {
+  color: orange;
+  margin: 5px 0;
+}
+
+.version-label {
+  display: inline-block;
+  cursor: pointer;
+  
+  font-size: 9px;
+}
+
+.version-text {
+  color: red;
+}
+
+/* Popup */
+.version-popup {
+  position: fixed;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  max-width: 260px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Popup title */
+.popup-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* List styling */
+.popup-list {
+  list-style-type: square;
+  padding-left: 18px;
+  margin: 0;
+  text-align: left;
+}
